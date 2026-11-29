@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="iconAccent" format="color" />
+    <attr name="iconInk" format="color" />
+    <attr name="iconMuted" format="color" />
+    <attr name="iconDeep" format="color" />
+</resources>

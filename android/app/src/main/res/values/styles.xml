@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="MobOSTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_aurora</item>
+        <item name="android:statusBarColor">@color/paper</item>
+        <item name="android:navigationBarColor">@color/paper</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorForeground">@color/ink</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="iconAccent">@color/accent</item>
+        <item name="iconInk">@color/ink</item>
+        <item name="iconMuted">@color/muted</item>
+        <item name="iconDeep">@color/accent_ink</item>
+    </style>
+
+    <style name="MobOSTheme.Splash">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+    <style name="MobOSTheme.Nuit">
+        <item name="iconAccent">#8C9FFF</item>
+        <item name="iconInk">#E8ECFF</item>
+        <item name="iconMuted">#9AA6C8</item>
+        <item name="iconDeep">#101426</item>
+    </style>
+
+    <style name="MobOSTheme.Aube">
+        <item name="iconAccent">#FFB27A</item>
+        <item name="iconInk">#FFF3E8</item>
+        <item name="iconMuted">#C9B7A8</item>
+        <item name="iconDeep">#2A150C</item>
+    </style>
+
+    <style name="MobOSTheme.Menthe">
+        <item name="iconAccent">#7CE7B2</item>
+        <item name="iconInk">#EAFBF2</item>
+        <item name="iconMuted">#A5C9B8</item>
+        <item name="iconDeep">#0C2018</item>
+    </style>
+
+    <style name="MobOSTheme.Blanc">
+        <item name="iconAccent">#FFFFFF</item>
+        <item name="iconInk">#FFFFFF</item>
+        <item name="iconMuted">#FFFFFF</item>
+        <item name="iconDeep">#FFFFFF</item>
+    </style>
+
+    <style name="MobOSTheme.Ciel">
+        <item name="iconAccent">#FFFFFF</item>
+        <item name="iconInk">#FFFFFF</item>
+        <item name="iconMuted">#FFFFFF</item>
+        <item name="iconDeep">#FFFFFF</item>
+    </style>
+
+    <style name="MobOSTheme.Flamme">
+        <item name="iconAccent">#FFFFFF</item>
+        <item name="iconInk">#FFFFFF</item>
+        <item name="iconMuted">#FFFFFF</item>
+        <item name="iconDeep">#FFFFFF</item>
+    </style>
+
+    <style name="MobosCrumb">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:textColor">@color/accent</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="MobCard">
+        <item name="android:background">@drawable/card_bg</item>
+        <item name="android:padding">16dp</item>
+    </style>
+</resources>

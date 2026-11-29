@@ -1,0 +1,26 @@
+# Ancienne démo web supersédée (hors périmètre du launcher Android)
+/.hallmark/
+/app.js
+/favicon.svg
+/index.html
+/styles.css
+/tokens.css
+
+# APK généré : seules les sources permettant de le reconstruire sont versionnées
+/MobOS-launcher.apk
+
+# Fichiers générés et configuration locale Android
+.gradle/
+**/build/
+/local.properties
+/android/local.properties
+/android/.idea/
+*.iml
+/captures/
+/externalNativeBuild/
+/.cxx/
+/android/app/release/
+
+# Fichiers système
+.DS_Store
+Thumbs.db

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#0B1017</color>
+    <color name="paper_2">#151D26</color>
+    <color name="paper_3">#202B36</color>
+    <color name="rule">#2A3542</color>
+    <color name="ink">#F1F4F5</color>
+    <color name="muted">#A8B2BD</color>
+    <color name="neutral">#8A97A5</color>
+    <color name="accent">#6EE7E8</color>
+    <color name="accent_ink">#0A1416</color>
+    <color name="ciel_start">#6EE7E8</color>
+    <color name="ciel_end">#3A7BD5</color>
+    <color name="flamme_start">#FFB27A</color>
+    <color name="flamme_end">#FF4E8A</color>
+    <color name="danger">#FF6B63</color>
+    <color name="wall_aurora_start">#0B1017</color>
+    <color name="wall_aurora_end">#142C34</color>
+    <color name="wall_night_start">#080B12</color>
+    <color name="wall_night_end">#151B2C</color>
+    <color name="wall_dawn_start">#0E1A1B</color>
+    <color name="wall_dawn_end">#1D3532</color>
+</resources>

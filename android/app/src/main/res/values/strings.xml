@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MobOS</string>
+    <string name="brand">MobOS</string>
+    <string name="version">Version 1.0</string>
+    <string name="boot_status">Démarrage de l’interface…</string>
+    <string name="dock_phone">Téléphone</string>
+    <string name="dock_messages">Messages</string>
+    <string name="dock_camera">Appareil photo</string>
+    <string name="all_apps">Toutes les applications</string>
+    <string name="settings">Réglages MobOS</string>
+    <string name="close">Fermer</string>
+    <string name="search_apps">Rechercher une application…</string>
+    <string name="dock_picker">Application du dock</string>
+    <string name="dock_default">Par défaut</string>
+</resources>

@@ -10,8 +10,17 @@ android {
         applicationId 'com.mobos.launcher'
         minSdk 26
         targetSdk 36
-        versionCode 1
-        versionName '1.0'
+        versionCode 3
+        versionName '1.0-alpha.3'
+    }
+
+    buildTypes {
+        release {
+            // APK installable pour la distribution alpha. Remplacer par une clé
+            // de release dédiée avant une publication stable.
+            signingConfig signingConfigs.debug
+            minifyEnabled false
+        }
     }
 
     compileOptions {

@@ -606,7 +606,7 @@ public class SettingsActivity extends Activity {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("MobOS 1.0")
+                .setTitle("MobOS 1.0-alpha.3")
                 .setMessage("MobOS est un lanceur Android : écran d’accueil simple avec un dock. Glisse vers le haut pour afficher toutes les applications.\n\n"
                         + "Sans root ni ROM, il ne peut pas modifier l’écran verrouillé, la barre d’état ni l’animation de démarrage du téléphone.")
                 .setPositiveButton("Compris", null)

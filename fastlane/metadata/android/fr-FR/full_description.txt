@@ -1,0 +1,12 @@
+MobOS est un lanceur Android simple et léger, pensé pour un écran d’accueil calme.
+
+Fonctionnalités :
+• Accueil minimal : horloge/date, dock et fond d’écran. Aucun widget, aucune recherche, aucun texte superflu.
+• Tiroir d’applications ouvert d’un geste vers le haut, dans le même écran.
+• Dock personnalisable (appui long sur un emplacement).
+• Favoris et recherche dans le tiroir uniquement (recherche insensible aux accents).
+• Pack d’icônes MobOS local au launcher, avec plusieurs palettes.
+• Réglages complets : fonds, styles d’icônes, heure/date, réinitialisation du dock/favoris.
+• Aucune collecte de données, aucune publicité.
+
+Limites sans root/ROM : un lanceur ne peut pas remplacer l’écran verrouillé, la barre d’état ni l’animation de démarrage du téléphone.

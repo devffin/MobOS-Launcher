@@ -1,0 +1,6 @@
+Première alpha publique.
+• Accueil minimal avec dock personnalisable.
+• Tiroir d’applications animé (glissement vers le haut).
+• Pack d’icônes MobOS local avec palettes et dégradés.
+• Favoris, recherche dans le tiroir, réglages par catégories avec recherche.
+• Personnalisation de l’heure/date et des fonds d’écran.

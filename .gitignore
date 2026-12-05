@@ -6,6 +6,9 @@
 /styles.css
 /tokens.css
 
+# Site vitrine autonome (dossier exclu de la repo du launcher)
+/website/
+
 # APK généré : seules les sources permettant de le reconstruire sont versionnées
 /MobOS-launcher.apk
 
@@ -24,3 +27,4 @@
 # Fichiers système
 .DS_Store
 Thumbs.db
+MobOS-launcher-*.apk

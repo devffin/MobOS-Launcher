@@ -1,0 +1,12 @@
+MobOS is a simple, lightweight Android launcher designed for a calm home screen.
+
+Features:
+• Minimal home: clock/date, dock and wallpaper. No widgets, no search, no clutter.
+• App drawer opened with an upward swipe, on the same screen.
+• Customizable dock (long press a slot).
+• Favorites and in-drawer search only (accent-insensitive).
+• Local MobOS icon pack with multiple palettes.
+• Full settings: wallpapers, icon styles, clock/date, dock/favorites reset.
+• No data collection, no ads.
+
+Limit without root/ROM: a launcher cannot replace the lock screen, status bar, or the phone's boot animation.

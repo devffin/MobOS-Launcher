@@ -1,0 +1,6 @@
+First public alpha.
+• Minimal home screen with a customizable dock.
+• Animated app drawer (swipe up).
+• Local MobOS icon pack with palettes and gradients.
+• Favorites, in-drawer search, categorized settings with search.
+• Clock/date and wallpaper customization.

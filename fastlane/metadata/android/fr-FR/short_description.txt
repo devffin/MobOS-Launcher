@@ -1,0 +1,1 @@
+Lanceur Android minimal, sans widgets ni recherche sur l’accueil.

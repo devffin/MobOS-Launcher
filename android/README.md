@@ -2,9 +2,11 @@
 
 Lanceur Android simple et installable sur Galaxy A13 (Android 8+). Il remplace l’écran d’accueil avec l’identité MobOS : **ni widgets, ni écran séparé pour la liste des applications**.
 
+Version actuelle : **1.0-alpha.3** (`versionCode 3`).
+
 ## Installer
 
-1. Copier `app/build/outputs/apk/debug/app-debug.apk` sur le téléphone.
+1. Télécharger l’APK depuis la page [Releases](https://github.com/devffin/MobOS-Launcher/releases) (ou construire localement).
 2. Autoriser l’installation d’applications inconnues pour le gestionnaire de fichiers utilisé.
 3. Installer l’APK, puis appuyer sur le bouton Accueil et choisir **MobOS**.
    - Ou : Paramètres → Applications → Applications par défaut → Écran d’accueil → MobOS.
@@ -17,7 +19,13 @@ Depuis ce dossier :
 .\gradlew.bat assembleDebug
 ```
 
-Java 17+ et un SDK Android installé sont nécessaires (`local.properties` pointe vers le SDK local). L’APK de debug est déjà construit et signé pour une installation manuelle.
+Pour une APK de release (signée avec la clé debug, adaptée à l’alpha) :
+
+```powershell
+.\gradlew.bat assembleRelease
+```
+
+Java 17+ et un SDK Android installé sont nécessaires (`local.properties` pointe vers le SDK local). L’APK de debug est générée dans `app/build/outputs/apk/debug/`, l’APK de release dans `app/build/outputs/apk/release/`.
 
 ## Interface
 
